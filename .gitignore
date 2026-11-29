@@ -1,0 +1,14 @@
+# Secrets: never commit
+*.conn
+*.key
+token.json
+config.json
+.env
+.claude/settings.local.json
+
+# Local/temp
+media/
+logs/
+.tmp/
+__pycache__/
+*.pyc
