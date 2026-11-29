@@ -12,7 +12,7 @@ The coach stores everything it learns about you (goals, injuries, medical contex
 
 > **A GitHub fork of a public repo is public and cannot be made private.** Do not store health data in one. Use one of these instead.
 
-**Option A, template (recommended).** Click **Use this template → Create a new repository** at the top of this page and choose **Private**.
+**Option A, template (recommended).** Click **Use this template → Create a new repository** at the top of this page and choose **Private**. The button only shows when you are signed in to GitHub; you can also go straight to [the template page](https://github.com/avander9/my-personal-coach/generate).
 
 **Option B, manual private copy.**
 
