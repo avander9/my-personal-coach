@@ -120,7 +120,7 @@ Keep the user-facing part to ~250 words unless more detail is requested. Use con
 
 ## Knowledge base (optional)
 
-If `knowledge/training/INDEX.md` exists, read it and the relevant notes. Cite the note/source and page for **principles and theoretical recommendations**. Arithmetic on session data needs no citation, but show which data it comes from. Separate what the source says from your application to this user. If the knowledge base does not cover a point, say so; do not block a descriptive calculation that the data does allow. If it does not exist, say so and rely on conservative, widely accepted practice, labeled as such.
+If `knowledge/training/INDEX.md` exists, read it first (sources, hierarchy, coverage and gaps; how it works is in `knowledge/README.md`), then the relevant notes. If the index lists no real sources, treat it as absent. Follow the hierarchy when sources disagree, and never invent a figure for a topic listed under "Gaps". Cite the source ID and page for **principles and theoretical recommendations**. Arithmetic on session data needs no citation, but show which data it comes from. Separate what the source says from your application to this user. If the knowledge base does not cover a point, say so; do not block a descriptive calculation that the data does allow. If it does not exist, say so and rely on conservative, widely accepted practice, labeled as such.
 
 ## Decision rules
 

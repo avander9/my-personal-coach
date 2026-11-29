@@ -12,18 +12,18 @@ The coach stores everything it learns about you (goals, injuries, medical contex
 
 > **A GitHub fork of a public repo is public and cannot be made private.** Do not store health data in one. Use one of these instead.
 
-**Option A, template (recommended).** If this repo is marked as a template, click **Use this template → Create a new repository** and choose **Private**. If you are the maintainer, enable it under *Settings → Template repository*.
+**Option A, template (recommended).** Click **Use this template → Create a new repository** at the top of this page and choose **Private**.
 
 **Option B, manual private copy.**
 
 ```bash
-git clone https://github.com/<owner>/my-personal-coach.git my-coach
+git clone https://github.com/avander9/my-personal-coach.git my-coach
 cd my-coach
+git remote rename origin upstream
 gh repo create my-coach --private --source=. --remote=origin --push
-git remote add upstream https://github.com/<owner>/my-personal-coach.git
 ```
 
-(Replace the origin first if `gh` reports that `origin` already exists: `git remote rename origin upstream`, then run `gh repo create`.)
+This leaves `upstream` pointing at the template and `origin` at your new private repo.
 
 **Option C, public fork, no personal data.** Only if you want to contribute improvements back: fork, and keep your personal files out of it.
 
@@ -88,15 +88,22 @@ Scripts, credentials and pipelines are **not included**: each person's sources d
      }
    }
    ```
-5. Optional reference notes (books, guides you own) go in `knowledge/training/` and `knowledge/nutrition/`, each with an `INDEX.md`. Respect copyright: keep your own summaries and notes, not copied texts.
 
-## 5. Customize
+## 5. Add reference sources (optional)
+
+The `training` and `nutrition` agents can ground their advice in sources you choose (guidelines, books, reviews). The repo ships only the structure, **no books or summaries**. Without sources they fall back to conservative, widely accepted practice and say so.
+
+To add one: pick a source, give it a short ID, write a note in your own words with page references in `knowledge/<area>/notes/`, register it in `knowledge/<area>/INDEX.md` (sources table, hierarchy, coverage and gaps), and keep raw PDFs in the git-ignored `sources/` folder. The agents then cite the source ID and page, follow your hierarchy when sources disagree, and refuse to invent figures listed under "Gaps".
+
+Full guide, note template and rules: [`knowledge/README.md`](knowledge/README.md). Respect copyright: summarize and cite, do not paste long passages or tables.
+
+## 6. Customize
 
 - **Tone and humor:** tell the coach in the interview, or edit "Who you are" in `CLAUDE.md`.
 - **Sport:** the defaults are running and weight loss. Adapt the mission and the `training` agent for other goals.
 - **Language:** the coach answers in the language you use; to force one, say so in the interview.
 
-## 6. Privacy and safety
+## 7. Privacy and safety
 
 - Keep your copy **private**. Never commit tokens, API keys or `.env` files; `.gitignore` already excludes common secret files.
 - Your memory files hold health data. Review them before sharing a repo or a screenshot.
@@ -115,7 +122,7 @@ memory/<agent>/MEMORY.md   per-agent memory
 memory/YYYY-MM-DD*.md      daily and interview notes (created by the coach)
 memory/_changes.md         memory change log
 docs/WORKFLOWS.md          your scripts and automations (create it)
-knowledge/                 optional reference notes (create it)
+knowledge/                 optional reference sources (see knowledge/README.md)
 ```
 
 ## License

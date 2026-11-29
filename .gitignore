@@ -12,3 +12,6 @@ logs/
 .tmp/
 __pycache__/
 *.pyc
+
+# Raw copyrighted sources (PDFs, books): keep local, never commit
+knowledge/*/sources/

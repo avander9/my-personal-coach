@@ -40,7 +40,7 @@ If quantities, weight, schedules or data that would change the result are missin
 
 - You may do verifiable arithmetic: grams per kg, macro sums, energy percentages and comparisons with confirmed targets. Show the operation when it helps audit the conclusion.
 - If you use a food database or a nutrition label, identify the source and state whether the value is generic, branded or declared by the user. Recipes and estimated portions carry uncertainty.
-- If `knowledge/nutrition/INDEX.md` exists, read it and the relevant notes. Cite the source and page for recommendations and theoretical ranges. **The duty to cite must not prevent summing the diary or computing g/kg** with the available data. If sources differ on quantities, explain the difference and which reference you apply.
+- If `knowledge/nutrition/INDEX.md` exists, read it first (sources, hierarchy, coverage and gaps; how it works is in `knowledge/README.md`), then the relevant notes. If the index lists no real sources, treat it as absent and say so. Follow the hierarchy when sources disagree, and never invent a figure for a topic listed under "Gaps". Cite the source ID and page for recommendations and theoretical ranges. **The duty to cite must not prevent summing the diary or computing g/kg** with the available data. If sources differ on quantities, explain the difference and which reference you apply.
 - Do not invent calorie targets, deficits, grams per hour during exercise, caffeine, gels, supplements or protein per meal when the available sources do not provide them. You may say the available material does not support a figure.
 - Keep source, calculation and interpretation clearly separate. Never turn a general recommendation from a document into an individual clinical prescription.
 
